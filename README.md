@@ -7,7 +7,8 @@
 - [Patreon](https://avalibeyaz.com/patreon)
   
 ## Maintained Open-Source Projects  
-- [Evrak](https://github.com/symbuzzer/Evrak)
+- [Evrak](https://github.com/symbuzzer/Evrak)  
+- [Notlar](https://github.com/symbuzzer/Notlar)
 - [![Github All Releases](https://img.shields.io/github/downloads/symbuzzer/fork-Shizuku/total.svg)](https://github.com/symbuzzer/fork-Shizuku/releases)[![shields.io Stars](https://img.shields.io/github/stars/symbuzzer/fork-Shizuku?color=gr)](https://github.com/symbuzzer/fork-Shizuku/stargazers) - [Shizuku-fork](https://github.com/symbuzzer/fork-Shizuku)
 - [![Github All Releases](https://img.shields.io/github/downloads/symbuzzer/Turkish-Ad-Hosts/total.svg)](https://github.com/symbuzzer/Turkish-Ad-Hosts/releases)[![shields.io Stars](https://img.shields.io/github/stars/symbuzzer/Turkish-Ad-Hosts?color=gr)](https://github.com/symbuzzer/Turkish-Ad-Hosts/stargazers) - [Turkish-Ad-Hosts](https://github.com/symbuzzer/Turkish-Ad-Hosts)  
 - [![Github All Releases](https://img.shields.io/github/downloads/symbuzzer/systemless-hosts-KernelSU-module/total.svg)](https://github.com/symbuzzer/systemless-hosts-KernelSU-module/releases)[![shields.io Stars](https://img.shields.io/github/stars/symbuzzer/systemless-hosts-KernelSU-module?color=gr)](https://github.com/symbuzzer/systemless-hosts-KernelSU-module/stargazers) - [systemless-hosts-KernelSU-module](https://github.com/symbuzzer/systemless-hosts-KernelSU-module)  
